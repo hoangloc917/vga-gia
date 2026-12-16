@@ -1576,7 +1576,7 @@
    "2026-12-12": 219990000,
    "2026-12-13": 219990000,
    "2026-12-14": 219990000,
-   "2026-12-16": 219990000
+   "2026-12-16": 229990000
   },
   "image": "https://product.hstatic.net/200000722513/product/tuf-rtx5090-o32g-gaming_box-with-card_nv-logo_25db96a2e4554f13b0008821144b0658.png"
  },
@@ -2414,5 +2414,12 @@
    "2026-12-16": 26890000
   },
   "image": "https://product.hstatic.net/200000722513/product/download__9__9c7082ec873745a6b31b62abef4df3b8.png"
+ },
+ "https://gearvn.com/products/card-man-hinh-gigabyte-aorus-geforce-rtx-5070-ti-master-16g": {
+  "name": "Card màn hình GIGABYTE AORUS GeForce RTX 5070 Ti MASTER 16G (GV-N507TAORUS M-16GD)",
+  "prices": {
+   "2026-12-16": 46990000
+  },
+  "image": "https://product.hstatic.net/200000722513/product/an_hinh_gigabyte_rtx_5070_ti_master_16g_gddr7_gv_n507taorus_m_16gd__1__f5d022771ffd4203b828c2ee2ba7b63e.jpg"
  }
 }
